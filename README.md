@@ -1,22 +1,72 @@
-# DSA_practice
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0733-flood-fill](https://github.com/Vanshi537/DSA_practice/tree/master/0733-flood-fill) |
-## Depth-First Search
-|  |
-| ------- |
-| [0733-flood-fill](https://github.com/Vanshi537/DSA_practice/tree/master/0733-flood-fill) |
-## Breadth-First Search
-|  |
-| ------- |
-| [0733-flood-fill](https://github.com/Vanshi537/DSA_practice/tree/master/0733-flood-fill) |
-## Matrix
-|  |
-| ------- |
-| [0733-flood-fill](https://github.com/Vanshi537/DSA_practice/tree/master/0733-flood-fill) |
-<!---LeetCode Topics End-->
+# 🚀 DSA Practice | LeetCode Solutions
+
+Welcome to my Data Structures and Algorithms repository!
+
+This repository documents my journey of mastering DSA through consistent problem-solving on **LeetCode**.
+
+It contains optimized solutions, detailed explanations, algorithmic patterns, and complexity analysis to develop strong problem-solving skills and prepare for technical interviews.
+
+Solutions are synced using **LeetHub v2**, with additional documentation maintained for learning and revision.
+
+---
+
+## 🎯 Goals
+
+- Strengthen Data Structures and Algorithms fundamentals.
+- Develop optimized problem-solving approaches.
+- Understand the intuition behind algorithms.
+- Master common coding interview patterns.
+- Improve time and space complexity analysis.
+- Prepare for technical interviews and competitive programming.
+
+## 📚 Topics Covered
+
+| Topic | Concepts |
+|---|---|
+| Arrays & Strings | Two Pointers, Sliding Window |
+| Linked Lists | Reversal, Fast & Slow Pointers |
+| Stack & Queue | Monotonic Stack, Queue |
+| Binary Search | Search Space, Boundaries |
+| Trees | Traversals, BST |
+| Graphs | BFS, DFS, Connected Components |
+| Dynamic Programming | Memoization, Tabulation |
+| Backtracking | Permutations, Combinations |
+| Greedy Algorithms | Sorting, Optimization |
+| Heaps | Priority Queue, Top K Elements |
+
+## 🧠 Problem-Solving Methodology
+
+Every documented problem aims to include:
+
+1. Problem understanding
+2. Approach and intuition
+3. Step-by-step algorithm
+4. Code implementation
+5. Time and space complexity
+6. Edge cases
+7. Key learnings and related patterns
+
+## 📊 Progress & Learning
+
+| Category | Details |
+|---|---|
+| Platform | LeetCode |
+| Sync Tool | LeetHub v2 |
+| Language | Java |
+| Current Focus | Graphs, BFS and DFS |
+| Primary Goal | Strong DSA fundamentals |
+
+## 🛠️ Tools
+
+- LeetCode
+- GitHub
+- LeetHub v2
+
+## 🌱 Learning Journey
+
+This repository is a continuous record of my problem-solving journey.
+
+I believe in understanding the logic behind every solution rather than memorizing code.
+
+**Consistency over shortcuts. Understanding over memorization.**
