@@ -70,3 +70,27 @@ This repository is a continuous record of my problem-solving journey.
 I believe in understanding the logic behind every solution rather than memorizing code.
 
 **Consistency over shortcuts. Understanding over memorization.**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
+## Depth-First Search
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
+## Union-Find
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
+## Matrix
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
+<!---LeetCode Topics End-->
