@@ -76,6 +76,7 @@ I believe in understanding the logic behind every solution rather than memorizin
 ## Array
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Depth-First Search
@@ -85,6 +86,7 @@ I believe in understanding the logic behind every solution rather than memorizin
 ## Breadth-First Search
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Union-Find
@@ -94,6 +96,11 @@ I believe in understanding the logic behind every solution rather than memorizin
 ## Matrix
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
