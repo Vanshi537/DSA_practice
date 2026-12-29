@@ -76,26 +76,31 @@ I believe in understanding the logic behind every solution rather than memorizin
 ## Array
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
