@@ -108,4 +108,16 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Vanshi537/DSA_practice/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Vanshi537/DSA_practice/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Vanshi537/DSA_practice/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
