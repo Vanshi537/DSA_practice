@@ -84,11 +84,13 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
+| [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
+| [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
@@ -120,4 +122,16 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Vanshi537/DSA_practice/tree/master/0002-add-two-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
