@@ -85,12 +85,14 @@ I believe in understanding the logic behind every solution rather than memorizin
 | ------- |
 | [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Vanshi537/DSA_practice/tree/master/0210-course-schedule-ii) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Vanshi537/DSA_practice/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
@@ -126,10 +128,12 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Vanshi537/DSA_practice/tree/master/0210-course-schedule-ii) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Vanshi537/DSA_practice/tree/master/0210-course-schedule-ii) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
