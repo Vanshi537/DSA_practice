@@ -77,6 +77,7 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
+| [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
@@ -120,6 +121,7 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Vanshi537/DSA_practice/tree/master/0002-add-two-numbers) |
+| [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
@@ -138,4 +140,20 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vanshi537/DSA_practice/tree/master/0207-course-schedule) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
