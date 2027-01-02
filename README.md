@@ -78,6 +78,7 @@ I believe in understanding the logic behind every solution rather than memorizin
 | ------- |
 | [0130-surrounded-regions](https://github.com/Vanshi537/DSA_practice/tree/master/0130-surrounded-regions) |
 | [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Vanshi537/DSA_practice/tree/master/0283-move-zeroes) |
 | [0542-01-matrix](https://github.com/Vanshi537/DSA_practice/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Vanshi537/DSA_practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Vanshi537/DSA_practice/tree/master/1020-number-of-enclaves) |
@@ -156,4 +157,8 @@ I believe in understanding the logic behind every solution rather than memorizin
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Vanshi537/DSA_practice/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Vanshi537/DSA_practice/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
